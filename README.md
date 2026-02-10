@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Привет, я разработчик игр на Unity
 
-<!--
-**Ykrop3301/Ykrop3301** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Мои системы для быстрого прототипирования
 
-Here are some ideas to get you started:
+| Система | Особенности | Ссылка |
+|--------|-------------|-----|
+| **Dialog System** | Вдохновленная системой диалогов Genshin Impact — полностью настраиваемая система диалогов с плавным появлением текста, анимациями персонажей и переключением камер. Построена на State Machine с модульной архитектурой и поддержкой неограниченного количества участников. | [DialogSystem](https://github.com/Ykrop3301/DialogSystem) |
+| **Inventory System** | Система инвентаря для Unity, вдохновлённая игрой Genshin Impact. Главная идея состоит в разделении предметов на разные инвентари по типу предмета (еда, оружие, расходники). | [InventorySystem](https://github.com/Ykrop3301/InventorySystem) |
+| **Currency System** | Гибкая система управления валютами для Unity, позволяющая легко и быстро добавлять любые типы валют без написания дополнительного кода. | [CurrencySystem](https://github.com/Ykrop3301/CurrencySystem) |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> Каждая система легко интегрируется в новый проект за <15 минут.
+
+---
+
+### Специализируюсь на создании игровых механик, быстром прототипировании и построении чистой архитектуры.
+
+---
+
+## 💼 Технологический стек
+
+`Unity 2021+` `C#` `Zenject` `UniRx` `UniTask` `Addressables` `DoTween` `Git` `ScriptableObjects`  `Unity UI`  
+
+---
+
+📫 **Связь**: [Telegram: @Ykrop3301] | [Email: ykrop3301@gmail.com] | [[HH.ru](https://hh.ru/resume/cd673fe0ff0fea06d10039ed1f48654c50467a)]
